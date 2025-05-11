@@ -37,7 +37,7 @@ pip freeze > requirements.txt
 * Technologijos, kurios buvo naudotos (pvz. Python, Flask, Django, React ir pan.)
 * Instrukcija, kaip paleisti projektą savo kompiuteryje
 
-Pavyzdys:
+# Pavyzdys:
 
 <pre><code>
 ## Projekto paleidimas
