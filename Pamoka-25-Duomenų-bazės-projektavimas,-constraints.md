@@ -100,7 +100,7 @@ ALTER TABLE coder ADD COLUMN position;
 SELECT * FROM coder;
 </code></pre>
 
-Tikriname pakeitimus
+# Tikriname pakeitimus
 
 <pre><code>
 PRAGMA table_info(coder);
