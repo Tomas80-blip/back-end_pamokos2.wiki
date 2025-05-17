@@ -52,6 +52,22 @@ with conn:
         print(f"Vartotojas {inp_username} neegzistuoja arba neteisingas slaptažodis")
 </code></pre>
 
+# SQL Injection ataka
+Vartotojas gali įvesti: ' OR True;-- ir sistema grąžins visus vartotojus.
+
+<pre><code>
+inp_username = "' OR True;--"
+inp_password = ""
+
+query = f"SELECT * FROM user WHERE user.username='{inp_username}' AND user.password='{inp_password}';"
+
+with conn:
+    print("=>>>>> ", query)
+    c.execute(query)
+    res = c.fetchall()
+    print("Jūsų profilio duomenys yra:", res)
+</code></pre>
+
 # SQL Injection apsauga naudojant parametrizuotas užklausas
 <pre><code>
 inp_username = input("Įveskite username: ")
