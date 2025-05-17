@@ -139,8 +139,8 @@ def one_project(project_id):
 
 ***
 # 5. Išvados
-* Kelių lentelių naudojimas leidžia modeliuoti sudėtingesnius duomenų ryšius.
-* Užsienio raktai ir relationship() padeda išlaikyti duomenų integralumą.
-* CRUD operacijos gali būti atliekamos ne tik pagrindinei lentelėi, bet ir susijusioms lentelėms.
+* **Kelių lentelių naudojimas** leidžia modeliuoti sudėtingesnius duomenų ryšius.
+* **Užsienio raktai** ir **relationship()** padeda išlaikyti duomenų integralumą.
+* **CRUD operacijos** gali būti atliekamos ne tik pagrindinei lentelėi, bet ir susijusioms lentelėms.
 
 Tai pagrindiniai principai, kuriuos studentai turi suprasti šioje pamokoje.
