@@ -19,7 +19,7 @@ npm start
 5. Naršyklėje atsidarys `http://localhost:3000`, kur bus matomas naujai sukurtas React projektas.
 
 ***
-2. Kas yra React ir kaip jis veikia?
+# 2. Kas yra React ir kaip jis veikia?
 React yra JavaScript biblioteka, kuri leidžia kurti vartotojo sąsajas naudojant komponentinę architektūrą.
 # React pagrindiniai principai:
 * **Deklaratyvumas** – vietoje tiesioginio DOM manipuliavimo naudojamas virtualus DOM.
