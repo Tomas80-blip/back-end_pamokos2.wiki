@@ -1,3 +1,4 @@
+# React įvadas: Komponentai ir JSX sintaksė
 # 1. Kaip įsidiegti React?
 React galima įdiegti keliais būdais, tačiau populiariausias yra naudojant create-react-app.
 
