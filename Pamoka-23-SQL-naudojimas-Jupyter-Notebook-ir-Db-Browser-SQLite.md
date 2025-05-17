@@ -90,6 +90,8 @@ SELECT * FROM cars WHERE make = "Ford" OR year > 2012;
 SELECT * FROM cars WHERE color NOT IN ("Violet", "Turquoise", "Crimson");
 </code></pre>
 
+***
+
 # Duomenų rikiavimas
 # ORDER BY
 Rikiuoti pagal kainą didėjančia tvarka:
