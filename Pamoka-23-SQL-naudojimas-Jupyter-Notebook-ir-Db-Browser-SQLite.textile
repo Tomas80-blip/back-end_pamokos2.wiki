@@ -119,8 +119,10 @@ SELECT * FROM cars WHERE make = "toyota" COLLATE NOCASE;
 SELECT "Gamintojas: " || make, model FROM cars;
 </code></pre>
 Pervadinti sujungtą stulpelį naudojant AS:
+<pre><code>
 %%sql
 SELECT "Gamintojas: " || make AS "Gamintojas", model FROM cars;
+</code></pre>
 
 ***
 # Skaičiavimai SQL užklausose
