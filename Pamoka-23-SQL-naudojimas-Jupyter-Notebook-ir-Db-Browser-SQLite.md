@@ -105,7 +105,7 @@ Rikiuoti mažėjančia tvarka:
 SELECT * FROM cars ORDER BY price DESC;
 
 ***
-COLLATE NOCASE – neatsižvelgia į didžiąsias ir mažąsias raides
+# COLLATE NOCASE – neatsižvelgia į didžiąsias ir mažąsias raides
 <pre><code>
 %%sql
 SELECT * FROM cars WHERE make = "toyota" COLLATE NOCASE;
