@@ -1,4 +1,4 @@
-# Pamoka: Kelių lentelių naudojimas Flask su SQLAlchemy
+# Pamoka: Flask su SQLAlchemy Kelių lentelių naudojimas 
 # 1. Įvadas į kelių lentelių naudojimą
 Kai aplikacijoje dirbame su sudėtingesniais duomenimis, dažnai reikia naudoti kelias tarpusavyje susijusias lenteles. Šiame konspekte išnagrinėsime, kaip sukurti dvi susijusias lenteles ir valdyti jų duomenis Flask aplikacijoje su SQLAlchemy.
 
