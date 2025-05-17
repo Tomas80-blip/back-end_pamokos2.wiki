@@ -55,12 +55,15 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return
+**    return """
     <h1>Homepage</h1>
     <p>Hello World!!!</p>
     <p><a href='/verslas'>pereiti į verslo skyrių</a></p>
+    """**
 </code></pre>
 
 **Paaiškinimas:**
-* render_template("index.html") – nurodo naudoti HTML šabloną.
-* names_for_template – perduoda Python sąrašą į HTML šabloną.
+* HTML kodas grąžinamas kaip teksto eilutė su return.
+* <a href='/verslas'> – nuoroda į kitą puslapį.
+
+
