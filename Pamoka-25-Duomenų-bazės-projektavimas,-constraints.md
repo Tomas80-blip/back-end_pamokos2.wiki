@@ -2,12 +2,12 @@
 # Duomenų bazės lygmens komandos
 Iki šiol daugiausiai dirbome su eilučių lygmens SQL komandomis. Tačiau turime ir duomenų bazės lygmens komandas, keičiančias duomenų bazės struktūrą.
 
-* CREATE TABLE - sukurti naują lentelę duomenų bazėje
-* DROP TABLE - ištrinti lentelę iš duomenų bazės(ne tik eilutes, bet visą lentelę kaip db vienetą)
-* ALTER TABLE - pakeisti lentelės struktūrą
-* DROP COLUMN - jungiasi su ALTER TABLE - ištrinti stulpelį iš lentelės
-* RENAME COLUMN - jungiasi su ALTER TABLE - pakeisti stulpelio pavadinimą
-* ADD COLUMN - jungiasi su ALTER TABLE - pridėti naują stulpelį
+* **CREATE TABLE** - sukurti naują lentelę duomenų bazėje
+* **DROP TABLE** - ištrinti lentelę iš duomenų bazės(ne tik eilutes, bet visą lentelę kaip db vienetą)
+* **ALTER TABLE** - pakeisti lentelės struktūrą
+* **DROP COLUMN** - jungiasi su ALTER TABLE - ištrinti stulpelį iš lentelės
+* **RENAME COLUMN** - jungiasi su ALTER TABLE - pakeisti stulpelio pavadinimą
+* **ADD COLUMN** - jungiasi su ALTER TABLE - pridėti naują stulpelį
 
 # Lentelės sukūrimas
 Sukuriame lentelę coder.
@@ -35,11 +35,11 @@ SELECT * FROM coder;
 CONSTRAINTS yra apribojimai ir taisyklės lentelės stulpeliams, surašomi lentelės kūrimo sakinyje, kuris pradedamas CREATE TABLE komandomis. Galimi CONSTRAINTS:
 
 * **PRIMARY KEY** - unikalus raktas, naudojamas eilutei lentelėje identifikuoti.
-* NOT NULL - stulpelyje negali būti NULL reikšmių.
-* UNIQUE - visos reikšmės stulpelyje turi būti unikalios.
-* CHECK - leidžia nustatyti sąlygą, kurią kiekviena eilutė turi atitikti.
-* FOREIGN KEY - užtikrina, kad reikšmė stulpelyje egzistuoja susietoje lentelėje kaip pirminis raktas.
-* DEFAULT - nustato numatytąją reikšmę, jei ji nepateikta.
+* **NOT NULL** - stulpelyje negali būti NULL reikšmių.
+* **UNIQUE** - visos reikšmės stulpelyje turi būti unikalios.
+* **CHECK** - leidžia nustatyti sąlygą, kurią kiekviena eilutė turi atitikti.
+* **FOREIGN KEY** - užtikrina, kad reikšmė stulpelyje egzistuoja susietoje lentelėje kaip pirminis raktas.
+* **DEFAULT** - nustato numatytąją reikšmę, jei ji nepateikta.
 
 # Lentelė su constraints
 Panaikinkime lentelę coder ir sukurkime ją iš naujo su apribojimais:
