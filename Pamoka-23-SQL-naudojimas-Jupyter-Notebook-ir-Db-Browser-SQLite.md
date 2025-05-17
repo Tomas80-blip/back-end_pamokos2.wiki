@@ -20,7 +20,7 @@ Kiekvienai SQL užklausai reikia pridėti %%sql direktyvą, o Python komentarai 
 
 # Duomenų atrinkimas naudojant SELECT
 
-Filtravimas su BETWEEN ... AND
+# Filtravimas su BETWEEN ... AND
 
 Šis filtras leidžia atrinkti reikšmes tam tikrame intervale, pvz., automobilius pagamintus tarp 1991 ir 1993 metų, kurių kaina viršija 20 000:
 
