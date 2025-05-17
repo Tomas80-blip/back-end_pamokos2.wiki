@@ -34,12 +34,12 @@ SELECT * FROM coder;
 # CONSTRAINTS
 CONSTRAINTS yra apribojimai ir taisyklės lentelės stulpeliams, surašomi lentelės kūrimo sakinyje, kuris pradedamas CREATE TABLE komandomis. Galimi CONSTRAINTS:
 
-PRIMARY KEY - unikalus raktas, naudojamas eilutei lentelėje identifikuoti.
-NOT NULL - stulpelyje negali būti NULL reikšmių.
-UNIQUE - visos reikšmės stulpelyje turi būti unikalios.
-CHECK - leidžia nustatyti sąlygą, kurią kiekviena eilutė turi atitikti.
-FOREIGN KEY - užtikrina, kad reikšmė stulpelyje egzistuoja susietoje lentelėje kaip pirminis raktas.
-DEFAULT - nustato numatytąją reikšmę, jei ji nepateikta.
+* **PRIMARY KEY** - unikalus raktas, naudojamas eilutei lentelėje identifikuoti.
+* NOT NULL - stulpelyje negali būti NULL reikšmių.
+* UNIQUE - visos reikšmės stulpelyje turi būti unikalios.
+* CHECK - leidžia nustatyti sąlygą, kurią kiekviena eilutė turi atitikti.
+* FOREIGN KEY - užtikrina, kad reikšmė stulpelyje egzistuoja susietoje lentelėje kaip pirminis raktas.
+* DEFAULT - nustato numatytąją reikšmę, jei ji nepateikta.
 
 # Lentelė su constraints
 Panaikinkime lentelę coder ir sukurkime ją iš naujo su apribojimais:
