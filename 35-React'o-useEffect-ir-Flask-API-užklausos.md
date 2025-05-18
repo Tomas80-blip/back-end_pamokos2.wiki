@@ -65,7 +65,7 @@ def get_vartotojai():
 if __name__ == "__main__":
     app.run(port=5000)
 ```
-# React komponentas, kuris kreipiasi į Flask API (App.js):
+# React komponentas, kuris kreipiasi į API (App.js):
 ```
 import React, { useEffect, useState } from "react";
 
