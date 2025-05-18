@@ -45,8 +45,7 @@ useEffect(() => {
 
 ***
 
-# 3. API duomenų užklausos naudojant fetch()
-# API užklausos naudojant React ir Flask
+# 3. API užklausos naudojant React ir Flask
 Pirmiausia, sukursime Flask API, kuris grąžins duomenis React aplikacijai.
 
 # Flask API (app.py):
@@ -66,7 +65,7 @@ def get_vartotojai():
 if __name__ == "__main__":
     app.run(port=5000)
 ```
-# React komponentas, kuris kreipiasi į API (App.js):
+# React komponentas, kuris kreipiasi į Flask API (App.js):
 ```
 import React, { useEffect, useState } from "react";
 
