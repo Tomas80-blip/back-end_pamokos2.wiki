@@ -1,6 +1,6 @@
 # React'o useEffect  ir API užklausos
 # 1. Kas yra `useEffect` ir kaip jis naudojamas?
-`useEffect` yra React kablys (hook), leidžiantis atlikti šalutinius efektus komponentuose, pvz., duomenų užklausas, DOM atnaujinimus ar laikmačius.
+`useEffect`(funkcija) yra React kablys (hook), leidžiantis atlikti šalutinius efektus komponentuose, pvz., duomenų užklausas, DOM atnaujinimus ar laikmačius.
 
 Pagrindinė sintaksė:
 ```
