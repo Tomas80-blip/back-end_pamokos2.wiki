@@ -101,9 +101,9 @@ export default function App() {
 }
 ```
 **Paaiškinimas:**
-* fetch("http://localhost:5000/api/vartotojai") siunčia GET užklausą į Flask API.
-* setVartotojai(data) išsaugo gautus duomenis būsenoje.
-* Sąrašas atvaizduojamas su .map() ciklu.
+* `fetch("http://localhost:5000/api/vartotojai")` siunčia GET užklausą į Flask API.
+* `setVartotojai(data)` išsaugo gautus duomenis būsenoje.
+* Sąrašas atvaizduojamas su `.map()` ciklu.
 
 ***
 
