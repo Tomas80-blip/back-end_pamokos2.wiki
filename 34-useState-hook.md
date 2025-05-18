@@ -1,6 +1,6 @@
 # React: useState kablys ir būsenos valdymas
-# 1. Kas yra useState ir kaip jis naudojamas?
-useState yra vienas iš pagrindinių React kablių (hooks), leidžiantis komponentams valdyti vidinę būseną. Jis dažniausiai naudojamas funkciniuose komponentuose vietoje this.state, kuris buvo naudojamas klasiniuose komponentuose.
+# 1. Kas yra `useState` ir kaip jis naudojamas?
+`useState` yra vienas iš pagrindinių React kablių (hooks), leidžiantis komponentams valdyti vidinę būseną. Jis dažniausiai naudojamas funkciniuose komponentuose vietoje `this.state`, kuris buvo naudojamas klasiniuose komponentuose.
 
 useState pagrindinė sintaksė:
 ```
