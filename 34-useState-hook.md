@@ -18,8 +18,8 @@ function Pavyzdys() {
 }
 ```
 **Paaiškinimas:**
-* useState("Pradinė reikšmė") nustato pradinę reikšmę.
-* setReiksme("Nauja reikšmė") atnaujina būseną.
+* `useState("Pradinė reikšmė")` nustato pradinę reikšmę.
+* `setReiksme("Nauja reikšmė")` atnaujina būseną.
 * Paspaudus mygtuką, nauja reikšmė atsiranda ekrane.
 
 ***
