@@ -1,4 +1,4 @@
-# React'o useEffect  užklausos į Flask API
+# React'o useEffect  ir API užklausos
 # 1. Kas yra `useEffect` ir kaip jis naudojamas?
 `useEffect` yra React kablys (hook), leidžiantis atlikti šalutinius efektus komponentuose, pvz., duomenų užklausas, DOM atnaujinimus ar laikmačius.
 
@@ -45,7 +45,7 @@ useEffect(() => {
 
 ***
 
-# 3. API užklausos naudojant React ir Flask
+# 3. API užklausa iš React'o į Flask API
 Pirmiausia, sukursime Flask API, kuris grąžins duomenis React aplikacijai.
 
 # Flask API (app.py):
