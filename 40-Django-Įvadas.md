@@ -103,11 +103,17 @@ Ką darome rašydami:
 python manage.py startapp blogas
 ```
 **Ką ši komanda daro?**
+
 * Sukuria naują Django aplikaciją (funkcinį modulį).
+
 **Kodėl tai reikia daryti?**
+
 * Aplikacijos yra vietos, kur rašome visą logiką: modelius, vaizdus, šablonus.
+
 **Rezultatas:**
+
 * Turime atskirą komponentą, kurį galime naudoti net ir kituose projektuose.
+
 
 **Nepamiršk: aplikaciją reikia pridėti į settings.py:**
 ```
