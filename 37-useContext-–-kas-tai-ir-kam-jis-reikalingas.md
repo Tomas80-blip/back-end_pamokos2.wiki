@@ -1,13 +1,13 @@
 # useContext – kas tai ir kam jis reikalingas?
 # Kas yra useContext?
-useContext yra React hook'as, leidžiantis pasiekti ir naudoti globaliai bendrinamą būseną bet kuriame komponente be papildomo props drilling (perdavimo per props).
+useContext yra React hook'as, leidžiantis pasiekti ir naudoti globaliai bendrinamą būseną bet kuriame komponente be papildomo `props drilling` (perdavimo per `props`).
 
 # Kam jis reikalingas?
 * Palengvina duomenų perdavimą per gilią komponentų hierarchiją.
 * Leidžia valdyti bendrinamą būseną be papildomo sudėtingumo.
-* Dažnai naudojamas kartu su React.createContext().
+* Dažnai naudojamas kartu su `React.createContext()`.
 
-# Kaip veikia useContext?
+# Kaip veikia `useContext`?
 1. Sukuriame kontekstą:
 ```
 import { createContext } from "react";
@@ -38,16 +38,16 @@ function ChildComponent() {
   return <p>Esama tema: {theme}</p>;
 }
 ```
-Kada naudoti useContext?
+Kada naudoti `useContext`?
 * Kai reikia bendrinti duomenis tarp kelių komponentų (pvz., tema, kalba, autentifikacijos būsena).
-* Kai props drilling tampa per sudėtingas.
-* Kai nereikia sudėtingos būsenos valdymo, kaip su Redux.
+* Kai `props drilling` tampa per sudėtingas.
+* Kai nereikia sudėtingos būsenos valdymo, kaip su `Redux`.
 
 ***
 # Būsenos dalijimasis tarp komponentų
 # Problema: kaip dalintis būsena tarp komponentų?
-* Perduoti per props (props drilling) – tinkama, kai komponentų medis nėra gilus.
-* Naudoti useContext – geriau, kai reikia pasiekti duomenis iš bet kurios komponento dalies.
+* Perduoti per `props` (props drilling) – tinkama, kai komponentų medis nėra gilus.
+* Naudoti `useContext` – geriau, kai reikia pasiekti duomenis iš bet kurios komponento dalies.
 * Naudoti būsenos valdymo biblioteką (Redux, Zustand) – kai būsena tampa sudėtinga.
 
 Pavyzdys su `useContext`
@@ -92,8 +92,8 @@ Redux – populiari būsenos valdymo biblioteka, leidžianti centralizuotai vald
 # Pagrindiniai konceptai
 1. Store – centrinė vieta, kur laikoma būsena.
 2. Actions – apibrėžia, kokie veiksmai keicia būseną.
-3. Reducers – funkcijos, kurios atnaujina būseną pagal gautą veiksmą (action).
-4. Dispatch – naudojamas veiksmams išsiųsti į reducer.
+3. Reducers – funkcijos, kurios atnaujina būseną pagal gautą veiksmą (`action`).
+4. Dispatch – naudojamas veiksmams išsiųsti į `reducer`.
 
 # Redux naudojimo pavyzdys
 ```
@@ -119,7 +119,7 @@ export const store = configureStore({ reducer: { counter: counterSlice.reducer }
 # Užduotis
 
 Sukurkite programėlę, kurioje:
-* Bus globali būsena su useContext.
+* Bus globali būsena su `useContext`.
 * Vartotojas galės įvesti tekstą viename komponente ir matyti jį kitame.
 
 # Sprendimas
