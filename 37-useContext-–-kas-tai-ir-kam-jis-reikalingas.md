@@ -110,6 +110,7 @@ const counterSlice = createSlice({
 
 export const { increment, decrement } = counterSlice.actions;
 export const store = configureStore({ reducer: { counter: counterSlice.reducer } });
+```
 
 ***
 
@@ -123,6 +124,7 @@ Sukurkite programėlę, kurioje:
 
 # Sprendimas
 1. Sukuriame kontekstą (`TextContext.js`)
+
 ```
 import { createContext, useState } from "react";
 
@@ -138,7 +140,9 @@ export function TextProvider({ children }) {
   );
 }
 ```
+
 2. Teksto įvedimo komponentas (`TextInput.js`)
+
 ```
 import { useContext } from "react";
 import { TextContext } from "./TextContext";
