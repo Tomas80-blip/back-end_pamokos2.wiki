@@ -21,21 +21,21 @@ class Post(models.Model):
     body = models.TextField()
     created_at = models.DateTimeField(auto_now_add=True)
 ```
-* CharField naudojamas trumpiems tekstams (būtinas max_length).
-* TextField leidžia rašyti ilgus tekstus.
-* DateTimeField su auto_now_add=True reiškia, kad reikšmė bus automatiškai užpildyta objekto sukūrimo metu.
-Django taip pat automatiškai prideda kiekvienam modeliui id lauką (pirminį raktą).
+* `CharField` naudojamas trumpiems tekstams (būtinas max_length).
+* `TextField` leidžia rašyti ilgus tekstus.
+* `DateTimeField` su `auto_now_add=True` reiškia, kad reikšmė bus automatiškai užpildyta objekto sukūrimo metu.
+Django taip pat automatiškai prideda kiekvienam modeliui `id` lauką (pirminį raktą).
 
 ***
-Modelių registravimas admin panelėje
-Kad būtų galima tvarkyti duomenis per administravimo sąsają, modelį reikia registruoti admin.py faile:
+# Modelių registravimas admin panelėje
+Kad būtų galima tvarkyti duomenis per administravimo sąsają, modelį reikia registruoti `admin.py` faile:
 ```
 from django.contrib import admin
 from .models import Post
 
 admin.site.register(Post)
 ```
-Tada, prisijungus prie http://127.0.0.1:8000/admin, matysi lentelę „Posts“, jei esi sukūręs supervartotoją:
+Tada, prisijungus prie `http://127.0.0.1:8000/admin`, matysi lentelę „Posts“, jei esi sukūręs supervartotoją:
 ```
 python manage.py createsuperuser
 ```
@@ -103,3 +103,5 @@ Post.objects.all()
 3. Kur laikomi migracijų failai ir kokį vaidmenį jie atlieka?
 4. Kodėl verta naudoti admin sąsają testuojant modelių veikimą?
 5. Ar galima pakeisti modelio pavadinimą nekeičiant duomenų bazės struktūros? Kodėl taip arba ne?
+
+***
