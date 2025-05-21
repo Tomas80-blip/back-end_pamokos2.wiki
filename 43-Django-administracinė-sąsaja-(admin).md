@@ -1,7 +1,7 @@
 # Django administracinė sąsaja (admin)
 
 ***
-Tikslai
+# Tikslai
 
 * Suprasti, kokią reikšmę turi administracinė sąsaja Django projektuose.
 * Išmokti aktyvuoti ir pritaikyti admin sistemą.
@@ -54,9 +54,9 @@ class PostAdmin(admin.ModelAdmin):
 admin.site.register(Post, PostAdmin)
 ```
 Papildomos `ModelAdmin` savybės:
-* search_fields – leidžia ieškoti pagal konkrečius laukus
-* list_filter – prideda filtravimo šoninius laukelius
-* ordering – nurodo pirminį įrašų rikiavimą
+* `search_fields` – leidžia ieškoti pagal konkrečius laukus
+* `list_filter` – prideda filtravimo šoninius laukelius
+* `ordering` – nurodo pirminį įrašų rikiavimą
 
 ***
 # Praktika
