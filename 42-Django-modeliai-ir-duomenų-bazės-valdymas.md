@@ -9,7 +9,7 @@
 
 ***
 # Teorija
-Django modelių sistema
+# Django modelių sistema
 Django modeliai yra centrinė vieta, kurioje aprašoma, kaip duomenys saugomi. Modelis yra Python klasė, paveldinti iš django.db.models.Model. Django automatiškai konvertuoja modelius į SQL lenteles pagal nurodytas savybes (laukelius).
 
 # Modelio apibrėžimas:
