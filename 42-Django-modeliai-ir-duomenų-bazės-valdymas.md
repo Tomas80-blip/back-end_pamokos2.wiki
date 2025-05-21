@@ -1,4 +1,4 @@
-Django modeliai ir duomenų bazės valdymas
+# Django modeliai ir duomenų bazės valdymas
 
 ***
 # Tikslai
