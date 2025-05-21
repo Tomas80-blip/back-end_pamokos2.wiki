@@ -76,6 +76,7 @@ Pavyzdys:`templates/pagrindinis.html`
 
 ***
 `render()` funkcija ir `context`
+
 Funkcija `render()` leidžia ne tik įkelti HTML failą, bet ir perduoti kintamuosius (kontekstą), kuriuos galima naudoti šablone:
 ```
 def pagrindinis(request):
