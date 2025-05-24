@@ -1,7 +1,7 @@
 # Django autentifikacija ir vartotojų sistema
 
 ***
-Tikslai
+# Tikslai
 
 * Suprasti, kaip Django valdo naudotojų autentifikaciją.
 * Išmokti sukurti registracijos, prisijungimo ir atsijungimo funkcionalumą.
