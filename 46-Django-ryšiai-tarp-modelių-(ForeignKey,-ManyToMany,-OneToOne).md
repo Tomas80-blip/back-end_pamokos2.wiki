@@ -46,7 +46,7 @@ class Post(models.Model):
 Naudojant `ForeignKey` ar `OneToOneField`, būtina nurodyti `on_delete` elgseną:
 
 * `CASCADE` – susijusiam objektui ištrynus, ištrinami ir priklausomi objektai
-* `SET_NULL` – nustatoma reikšmė null (reikia `null=True`)
+* `SET_NULL` – nustatoma reikšmė `null` (reikia `null=True`)
 * `PROTECT` – neleidžia ištrinti susijusio objekto
 * `SET_DEFAULT` – nustato numatytąją reikšmę
 
