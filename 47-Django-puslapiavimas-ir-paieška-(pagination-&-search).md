@@ -60,10 +60,14 @@ Formos pavyzdys šablone:
   <input type="text" name="q" placeholder="Ieškoti..." value="{{ request.GET.q }}">
   <button type="submit">Ieškoti</button>
 </form>
+```
 
 ***
-# Q objektai
+
+# `Q` objektai
+
 `Q` objektai leidžia kurti sudėtingesnes filtravimo sąlygas, naudojant `OR` vietoje įprasto AND.
+
 ```
 from django.db.models import Q
 
@@ -73,9 +77,11 @@ if query:
         Q(title__icontains=query) | Q(body__icontains=query)
     )
 ```
+
 Tai naudinga, kai norime ieškoti pagal kelis laukus vienu metu.
 
 ***
+
 # Praktika
 1. Sukurk `ListView` arba funkciją, kuri rodo visus įrašus naudodama `Paginator` (po 5 įrašus puslapyje).
 2. Pridėk paieškos formą (naudodamas GET metodą), kuri leidžia ieškoti pagal pavadinimą (`title`).
@@ -86,10 +92,10 @@ Tai naudinga, kai norime ieškoti pagal kelis laukus vienu metu.
 
 ***
 # Klausimai savikontrolei
-1. Kaip veikia Paginator klasė ir kodėl naudinga ją naudoti?
-2. Kuo skiriasi paginator.get_page() nuo paginator.page()?
+1. Kaip veikia `Paginator` klasė ir kodėl naudinga ją naudoti?
+2. Kuo skiriasi `paginator.get_page()` nuo `paginator.page()`?
 3. Kodėl naudinga naudoti GET formą paieškai, o ne POST?
-4. Kada naudoti Q objektus vietoje paprasto .filter()?
+4. Kada naudoti `Q` objektus vietoje paprasto `.filter()`?
 5. Kaip užtikrinti, kad paieškos parametras išliktų perėjus tarp puslapių?
 
 ***
