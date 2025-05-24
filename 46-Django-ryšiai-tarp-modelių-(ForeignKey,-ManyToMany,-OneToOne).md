@@ -1,4 +1,4 @@
-Django ryšiai tarp modelių (ForeignKey, ManyToMany, OneToOne)
+# Django ryšiai tarp modelių (ForeignKey, ManyToMany, OneToOne)
 
 ***
 # Tikslai
