@@ -14,8 +14,8 @@
 # MEDIA_URL ir MEDIA_ROOT
 
 Django projekte failų įkėlimui būtina aiškiai nurodyti, kur bus saugomi įkelti failai (serveryje) ir kokiu adresu jie bus pasiekiami naršyklėje.
-* MEDIA_ROOT – tai serverio kelias į katalogą, kuriame laikomi įkelti failai.
-* MEDIA_URL – tai URL prefiksas, per kurį šie failai bus pasiekiami naršyklėje.
+* `MEDIA_ROOT` – tai serverio kelias į katalogą, kuriame laikomi įkelti failai.
+* `MEDIA_URL` – tai URL prefiksas, per kurį šie failai bus pasiekiami naršyklėje.
 
 Šie nustatymai rašomi `settings.py` faile:
 ```
