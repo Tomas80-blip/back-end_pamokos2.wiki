@@ -81,7 +81,7 @@ else:
 ***
 # Prieigos ribojimas
 Django leidžia lengvai apsaugoti tam tikrus puslapius:
-1. Funkcijų vaizduose su dekoratoriumi `@login_required`:
+1. **Funkcijų vaizduose su dekoratoriumi `@login_required`:**
 ```
 from django.contrib.auth.decorators import login_required
 
@@ -89,7 +89,7 @@ from django.contrib.auth.decorators import login_required
 def tik_prisijungusiems(request):
     return render(request, 'slaptas.html')
 ```
-2. Klasiniuose vaizduose su `LoginRequiredMixin`:
+2. **Klasiniuose vaizduose su `LoginRequiredMixin`:**
 ```
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.views.generic import TemplateView
@@ -100,7 +100,7 @@ class SlaptasPuslapis(LoginRequiredMixin, TemplateView):
 Be autentifikacijos, šie metodai automatiškai peradresuoja neprisijungusį vartotoją į prisijungimo puslapį.
 
 ***
-Praktika
+# Praktika
 1. Sukurk registracijos formą naudodamas UserCreationForm klasę ir parodyk ją registracija.html šablone. Pridėk validacijos klaidų rodymą.
 2. Sukurk vaizdą views.py, kuris priima POST užklausą su forma ir sukuria naują vartotoją, jei duomenys tinkami.
 3. Sukurk LoginView ir LogoutView maršrutus. Sukurk šabloną prisijungti.html su forma.
