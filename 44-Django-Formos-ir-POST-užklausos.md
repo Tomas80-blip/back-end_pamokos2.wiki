@@ -41,7 +41,7 @@ class PostForm(forms.ModelForm):
 
 ***
 
-POST užklausos ir `request.POST`
+# POST užklausos ir `request.POST`
 
 Kai naudotojas pateikia formą, ji siunčiama į serverį naudojant POST metodą. Django gali prieiti prie duomenų per `request.POST`.
 
