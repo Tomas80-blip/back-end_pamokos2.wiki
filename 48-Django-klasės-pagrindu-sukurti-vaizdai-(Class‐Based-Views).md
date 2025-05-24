@@ -4,9 +4,9 @@
 
 # Tikslai
 * Suprasti, kuo klasės pagrindu kuriami vaizdai (CBV) skiriasi nuo funkcinių vaizdų (FBV).
-* Išmokti naudoti ListView, DetailView, CreateView, UpdateView, DeleteView.
-* Suprasti, kaip naudoti get_context_data() papildomiems duomenims perduoti į šabloną.
-* Naudoti success_url nurodant, kur peradresuoti po sėkmingos operacijos.
+* Išmokti naudoti `ListView`, `DetailView`, `CreateView`, `UpdateView`, `DeleteView`.
+* Suprasti, kaip naudoti `get_context_data()` papildomiems duomenims perduoti į šabloną.
+* Naudoti `success_url` nurodant, kur peradresuoti po sėkmingos operacijos.
 
 ***
 
