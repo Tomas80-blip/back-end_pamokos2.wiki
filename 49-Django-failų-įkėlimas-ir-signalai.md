@@ -134,6 +134,12 @@ Be šio importavimo signalai nebus aktyvuoti.
 1. Pridėk `ImageField` prie modelio `Profile` su `upload_to='profiliai/'`.
 2. Sukurk `ModelForm`, kuris leidžia redaguoti `profile_picture` lauką.
 3. `views.py` faile:
+```
+if request.method == 'POST':
+    form = ProfileForm(request.POST, request.FILES, instance=request.user.profile)
+    if form.is_valid():
+        form.save()
+```
 4. Šablone parodyk įkeltą paveikslėlį su `{{ user.profile.profile_picture.url }}`.
 5. Įsitikink, kad veikia failų rodymas per `MEDIA_URL`.
 6. Sukurk `signals.py` ir `post_save` signalą, kuris automatiškai sukuria `Profile` objektą naujam `User`.
