@@ -106,8 +106,8 @@ Tai reiškia: kai tik sukuriamas naujas `User` objektas, automatiškai bus sukur
 
 Kad signalai veiktų, jie turi būti importuoti. Įprasta praktika:
 
-1. Sukurti failą signals.py aplikacijoje.
-2. Importuoti jį apps.py faile, perrašius ready() metodą:
+1. Sukurti failą `signals.py` aplikacijoje.
+2. Importuoti jį `apps.py` faile, perrašius `ready()` metodą:
 ```
 class BlogasConfig(AppConfig):
     name = 'blogas'
