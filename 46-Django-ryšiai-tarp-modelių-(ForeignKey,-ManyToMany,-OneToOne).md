@@ -12,7 +12,7 @@
 # Modelių ryšiai
 Django leidžia kurti ryšius tarp modelių naudojant tris pagrindinius laukų tipus:
 1. **`ForeignKey`** – vienas-prie-daugelio (many-to-one):
-    * Pvz., kiekvienas komentaras priklauso vienam įrašui (Comment → Post).
+    * Pvz., kiekvienas komentaras priklauso vienam įrašui (`Comment` → `Post`).
 ```
 class Post(models.Model):
     title = models.CharField(max_length=200)
