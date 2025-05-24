@@ -1,4 +1,4 @@
-Django autentifikacija ir vartotojų sistema
+# Django autentifikacija ir vartotojų sistema
 
 ***
 Tikslai
