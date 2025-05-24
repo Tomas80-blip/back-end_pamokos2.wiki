@@ -66,7 +66,7 @@ Formos pavyzdys šablone:
 
 # `Q` objektai
 
-`Q` objektai leidžia kurti sudėtingesnes filtravimo sąlygas, naudojant `OR` vietoje įprasto AND.
+`Q` objektai leidžia kurti sudėtingesnes filtravimo sąlygas, naudojant `OR` vietoje įprasto `AND`.
 
 ```
 from django.db.models import Q
