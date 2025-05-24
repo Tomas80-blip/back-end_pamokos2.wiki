@@ -1,7 +1,7 @@
 # Django puslapiavimas ir paieška (pagination & search)
 
 ***
-Tikslai
+# Tikslai
 
 * Išmokti padalinti duomenis į puslapius naudojant Django Paginator klasę.
 * Įgyvendinti paieškos funkcionalumą naudojant formą ir užklausos parametrus.
