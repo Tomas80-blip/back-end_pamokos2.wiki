@@ -100,10 +100,12 @@ Rikiuoti pagal kainą didėjančia tvarka:
 %%sql
 SELECT * FROM cars ORDER BY price;
 </code></pre>
+
 Rikiuoti mažėjančia tvarka:
+```
 %%sql
 SELECT * FROM cars ORDER BY price DESC;
-
+```
 ***
 # COLLATE NOCASE – neatsižvelgia į didžiąsias ir mažąsias raides
 <pre><code>
@@ -152,24 +154,34 @@ Dažniausiai naudojamos grupavimo funkcijos:
 %%sql
 SELECT MIN(price), MAX(price), AVG(price) FROM cars;
 </code></pre>
+
+Automobilių kiekis pagal gamintoją:
+
 <pre><code>
 %%sql
 SELECT make, count(*) FROM cars GROUP BY make;
 </code></pre>
+
+Brangiausios spalvos pagal didžiausią kainą:
+
 <pre><code>
 %%sql
 SELECT color, max(price), make, model FROM cars GROUP BY color ORDER BY price DESC;
 </code></pre>
 
 ***
+
 # Sudėtingesnės užklausos su filtravimu ir grupavimu
+
 Atrenkami brangiausi kiekvieno gamintojo automobiliai, išskyrus tam tikrus gamintojus:
 
 <pre><code>
 %%sql
 SELECT make, model, year, MAX(price) AS "maxas" FROM cars WHERE make NOT IN ("Toyota", "Mercury", "Volvo") GROUP BY make ORDER BY year;
 </code></pre>
+
 Pridedame papildomą filtrą HAVING, kuris atrenka tik automobilius pigesnius nei 80 000:
+
 <pre><code>
 %%sql
 SELECT make, model, year, MAX(price) AS "maxas" FROM cars WHERE make NOT IN ("Toyota", "Mercury", "Volvo") GROUP BY make HAVING maxas < 80000 ORDER BY year;
@@ -178,10 +190,10 @@ SELECT make, model, year, MAX(price) AS "maxas" FROM cars WHERE make NOT IN ("To
 ***
 
 # Išvados
-* SQL leidžia efektyviai manipuliuoti duomenimis naudojant įvairius filtrus (WHERE, IN, LIKE, BETWEEN ir kt.).
-* ORDER BY leidžia rikiuoti duomenis, o GROUP BY – atlikti grupavimo operacijas.
-* Agregavimo funkcijos (SUM, AVG, MAX, MIN) padeda atlikti statistinius skaičiavimus.
-* Kombinuotos sąlygos su AND, OR, NOT leidžia vykdyti sudėtingesnes užklausas.
+* SQL leidžia efektyviai manipuliuoti duomenimis naudojant įvairius filtrus (`WHERE`,`IN`, `LIKE`, `BETWEEN` ir kt.).
+* `ORDER BY` leidžia rikiuoti duomenis, o `GROUP BY` – atlikti grupavimo operacijas.
+* Agregavimo funkcijos (`SUM`, `AVG`, `MAX`, `MIN`) padeda atlikti statistinius skaičiavimus.
+* Kombinuotos sąlygos su `AND`, `OR`, `NOT` leidžia vykdyti sudėtingesnes užklausas.
 * SQL sintaksė yra intuityvi, tačiau reikia atidžiai pasirinkti užklausų vykdymo eiliškumą.
 
 
